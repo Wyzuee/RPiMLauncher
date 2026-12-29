@@ -52,7 +52,9 @@
 | Performans · 90 | 90 FPS hedefi | 1920×1080 · iç 1478×832 · Ultra Quality · FG 3× |
 | Yüksek FPS · 120 | 120 FPS hedefi | 1920×1080 · iç 1280×720 · Kalite · FG 4× |
 
-> **Test notu (RTX 5060 8 GB, 2560×1440, 45 sn oyun içi ölçüm):** Kalite 22 FPS ort. (min 4, VRAM 7.07 GB), Dengeli 12 FPS (min 0), Performans 30 FPS (girişte takılma), Yüksek FPS 27 FPS (min 8), **Önerilen · 90 = 29.7 / 29.4 FPS ort., min 23–25, ms max ~41, VRAM ~6.4 GB (~0.8 GB boşluk)**. Yeni profil `optimum` kimliğiyle `profile.rs`'e eklendi; Otomatik, 8 GB ve altı kartlarda onu seçer.
+> **Test notu (RTX 5060 8 GB, 2560×1440, 45 sn oyun içi ölçüm):** Kalite 22.1 FPS ort. (min 4, ms max 240, VRAM 7.07 GB), Dengeli 12.3 FPS (min 0, 10.9 sn takılma), Performans · 90 24.8 FPS (min 2), Yüksek FPS · 120 27.4 FPS (min 8), **Önerilen · 90 = kilitli 30 FPS tabanı (min 29, ms max 34, VRAM ~6.85 GB, boş RAM ~950 MB)**. Yeni profil `optimum` kimliğiyle `profile.rs`'e eklendi; Otomatik, 8 GB ve altı kartlarda onu seçer.
+>
+> **Ölçüm notu / sistem ipucu:** İlk testlerde aynı profilde bile rastgele 3–10 sn takılmalar görüldü; nedeni Windows sayfa dosyasının (pagefile) 5400 rpm HDD'de olmasıydı (oyun 17–19 GB bellek ayırıyor, RAM 16 GB). Sayfa dosyası NVMe SSD'ye (16–32 GB) taşındıktan sonra aynı profil **45 sn boyunca 44/45 örnekte tam 30 FPS, min 29, ms max 34** ölçüldü. GTA VI oynarken sayfa dosyanızı mutlaka SSD/NVMe'de tutun.
 >
 > **Sistem ipucu:** Sayfa dosyası (pagefile) HDD'deyse oyunun 17–19 GB'lık bellek ihtiyacı yüzünden 3–10 saniyelik takılmalar olur — Windows sayfa dosyasını NVMe/SSD'de tutun (16–32 GB).
 
