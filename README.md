@@ -1,2 +1,84 @@
-# RPiMLauncher
-RπM Launcher
+# RπM Launcher
+
+**GTA VI için performans odaklı, her şeyi tek yerde toplayan Türkçe launcher — v0.1.0 (beta).**
+
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.1.0--beta-ff4d2e)](../../releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1d2533)](../../releases)
+[![Dil](https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e%20%2F%20English-37d67a)](#dil--language)
+
+## Öne çıkanlar
+
+- **Yerleşik RπM Runtime — optimize çalıştırıcı `rpim.exe`** (vodka tabanlı) — oyun artık `vodka.exe` yerine RπM'e özel `rpim.exe` ile başlatılır. Çalıştırma anında zararsız işletim sistemi optimizasyonları uygulanır: 1 ms zamanlayıcı çözünürlüğü, runtime'ya **Yüksek** CPU önceliği, oyuna **yüksek performanslı GPU** tercihi, GameDVR kapalı, Oyun Modu açık, tam ekran pencere iyileştirmeleri — **render kalitesi düşürülmeden** daha kararlı yükleme.
+- **DLSS / DLSS RR / DLSS INT8 / FSR / XeSS / Streamline / MFG-Unlocker** bileşenleri tek tıkla kurulur (GPU'ya göre otomatik seçim).
+- **Akıllı profil merdiveni** — donanım (GPU adı, VRAM) + monitör çözünürlüğü otomatik algılanır; çıkış merdiveni: **4K → 2K → 1080p → 720p → 480p**.
+- **Basit ve Gelişmiş ayarlar** — Basit görünümde yalnızca birkaç seçim: çözünürlük, kare üretimi (FG), DLSS seçici + modu, hareket bulanıklığı (aç/kapa). Tek sabit **"Uygula ve Kaydet"** düğmesi; siz basmadan hiçbir şey diske yazılmaz.
+- **"Özel" (Custom) profil** — herhangi bir ayarı elle değiştirdiğinizde profil otomatik olarak *Özel*'e geçer. Ayar dosyası paylaşılmaz: tek uygulama = tek `settings.ini`.
+- **Tek tıkla GTA VI kurulumu** — `part1.rar` … `part5.rar` (CYBERLEEK 1.0.2.1, Xbox) parçaları tek klasöre indirilir; launcher boyutları doğrular, yerleşik **7-Zip** ile çıkarır, arşiv içindeki kurulumu (`setup.exe` / `install.exe` / `*.msi`) bulup başlatır ve oyun klasörünü otomatik kaydeder. Eski uzun dosya adları da tanınıp `partN.rar` olarak işlenir.
+- **Shader prewarm** — %100 olmadan "Başlat" kilitli kalır; shaderlar bir kez hazırlanır.
+- **Optimizasyon paketleri** — *Kaliteyi Koru*, *Dengeli Kazanç*, *4 GB Dostu* (gerçek profil uygular: gölge, çim, yaya/trafik, doku detayı, iç render).
+- **Kayıt aktarımı** — "Tara" düğmesi bilgisayardaki tüm GTA VI kayıtlarını modal pencerede listeler; içe/dışa aktar, mevcut kayıt otomatik yedeklenir.
+- **gta6-mods.fr (TR) entegrasyonu** — Modlar sekmesinde popüler modlar listelenir, "İndir & Kur" tek tık; site ücretsiz hesap isterse mod sayfası tarayıcıda açılır.
+- **Oyun sırasında RAM + VRAM temizliği** — ilk temizlik 45 sn sonra, sonra seçilen aralıkla (varsayılan 2 dk).
+- **Oyun içi overlay** — **F9** performans paneli (Kapalı / Basit / Tam), **F10** ayarlar menüsü; RπM logosu (π rozeti), RPiM marka metni, **sürüm 0.1.0** ve launcher teması renkleri ile.
+- **Otomatik güncelleme** — bu repodaki en son Release kontrol edilir, sadece setup EXE indirilir. Depo adı uygulamaya gömülüdür (`Wyzuee/RPiMLauncher`).
+- **Türkçe arayüz + English**, Türkçe hata mesajları ve komutlar.
+
+## Ekran görüntüleri
+
+| Oyun / Profil | Ayarlar — Basit |
+| --- | --- |
+| ![Oyun sekmesi](screenshots/01-oyun.png) | ![Ayarlar Basit](screenshots/02-ayarlar.png) |
+
+| Ayarlar — Gelişmiş | Kurulum — GTA VI parçaları |
+| --- | --- |
+| ![Ayarlar Gelişmiş](screenshots/03-ayarlar-gelismis.png) | ![Kurulum](screenshots/05-kurulum.png) |
+
+| Modlar (gta6-mods.fr) | Kayıt dosyası kartı (Ayarlar) |
+| --- | --- |
+| ![Modlar](screenshots/04-modlar.png) | ![Kayıtlar](screenshots/06-kayitlar.png) |
+
+| Oyun içi performans paneli (F9) | Oyun içi ayarlar menüsü (F10) |
+| --- | --- |
+| ![Overlay F9](screenshots/07-overlay-f9.png) | ![Overlay F10](screenshots/08-overlay-f10.png) |
+
+## Çözünürlük / profil merdiveni
+
+| Profil | Amaç | 8 GB / 2K monitör örneği (RTX 5060) |
+| --- | --- | --- |
+| Otomatik ★ | Donanıma göre en dengeli (→ Kalite) | 2560×1440 · iç 1708×960 · Kalite · FG 2× |
+| Kalite · 60 | Görüntü kalitesi | 2560×1440 · iç 1708×960 · Kalite · FG 2× |
+| Dengeli · 60 | Kalite/performans dengesi | 2560×1440 · iç 1280×720 · Performans · FG 2× |
+| Performans · 90 | 90 FPS hedefi | 1920×1080 · iç 960×540 · Performans · FG 3× |
+| Yüksek FPS · 120 | 120 FPS hedefi | 1280×720 · iç 720×720 · Kalite · FG 4× |
+
+VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tavanı (4K / 2K / 1080p / 720p / 480p) bu tablonun üstüne **tavan** olarak uygulanır: örneğin **4 GB modu** 2K monitörü düşük çözünürlüğe indirir. Kare hızı hedefi `30` + kare temposu açıktır; Performans 3×, Yüksek FPS 4× FG kullanır.
+
+## Kurulum
+
+1. Sağdaki **Releases** bölümünden `RPM-Launcher-Setup-0.1.0.exe` dosyasını indirin. Yalnızca launcher arayüzünü güncellemek isterseniz `rpm-launcher.exe` dosyasını indirip kurulu `C:\App\RπM\rpm-launcher.exe` üzerine kopyalamanız yeterlidir.
+2. Setup'ı çalıştırın; oyun klasörünüzü seçin (launcher içinden **Kurulum → Klasör Seç…** ile sonradan değiştirilebilir).
+3. İlk açılışta sihirbaz GPU adı + VRAM'inize göre önerilen profili (★) gösterir; tek tıkla uygulayın.
+4. **Kurulum** sekmesinde eksik bileşenler için **Eksikleri Kur** düğmesine basın.
+5. Shader prewarm %100 olunca **Başlat** açılır; oyun `rpim.exe` optimize çalıştırıcısı ile başlar.
+
+### GTA VI oyun dosyalarını tek tıkla kurmak
+
+**Kurulum** sekmesindeki "GTA VI Kurulumu" kartı beş parçayı listeler (`part1.rar`…`part5.rar`). Parça linkleri (gofile) tarayıcıda açılır; beşini de aynı klasöre indirin, launcher'a klasörü gösterin. "Tek Tıkla Kur" düğmesi boyutları doğrular, parçaları çıkarır, içindeki setup'ı başlatır ve oyun klasörünü kaydeder. Toplam ~224 GB gerektiğinden launcher disk alanı az olan sürücüde sizi uyarır — D: gibi boş bir sürücü seçin.
+
+> Beta notu: v0.1.0 ilk beta sürümüdür. Kurulum paketi yerleşik runtime + 7-Zip + bileşenler dahil ~755 MB'tır.
+
+## Bilinen sınırlar (beta)
+
+- **gofile.io** bağlantıları bazı ağlarda erişilemez; part tabanlı GTA VI kurulumu linkler erişilebilir olduğunda etkinleşir (launcher linkleri tarayıcıda açar).
+- **gta6-mods.fr** doğrudan arşiv indirmesi Cloudflare + form girişi ister; "İndir & Kur" giriş gerektiğinde sayfayı tarayıcıda açar ve Türkçe bilgi verir.
+- Türkçe dublaj (ses) paketi henüz dahil değildir; altyazı paketi hazırdır.
+- Oyun içi F9/F10 overlay'i runtime ikilisindeki marka alanları ve sürüm sabitleri yamalanarak RπM'e uyarlanır (`scripts/patch_overlay_brand.py`).
+- Yönetici yetkisi isteyen bekleyen RAM/VRAM temizliği (elevated standby purge) ve önbellek temizleme eşikleri sonraki sürümdedir.
+
+## Dil / Language
+
+Arayüz Türkçe ve İngilizce'dir; sağ üstteki **Türkçe** düğmesiyle değiştirilir. Komutlar ve hata mesajları Türkçe'dir.
+
+## Lisans
+
+Bu proje kişisel bir beta çalışmasıdır; GTA VI ve ilgili ticari markalar sahiplerine aittir.
