@@ -14,7 +14,7 @@
 - **gta6-mods.fr (TR)** mod listesi ve "İndir & Kur".
 - **OBS bağımlılığı kaldırıldı.**
 - **Oyun içi F9/F10 overlay**: RπM logosu (π rozeti), RPiM marka metinleri, **sürüm 0.1.0** (hem F9 panel başlığı hem F10 ayarlar menüsü) ve launcher tema renkleri. F9 paneli Kapalı/Basit/Tam döngüsü, F10 ayarlar menüsü.
-- **Yeni profil "Onerilen · 90"**: oyun ici test serisinin (Kalite / Dengeli / Performans / Yuksek FPS + ayarli varyantlar; RTX 5060 8 GB, 2560x1440) kazanani. 1080p sinifi cikis + DLSS Ultra Quality (~832p) ic render, doku detayi 1 kademe dusuk, FG 3x = 90 FPS. 45 sn'lik olcumde 29.7/29.4 FPS taban, ms max ~41, VRAM ~6.4 GB (~0.8 GB bosluk). **Otomatik** artik 8 GB ve alti kartlarda bu profili secer.
+- **Yeni profil "Önerilen · 90"**: oyun içi test serisinin (Kalite / Dengeli / Performans / Yüksek FPS + ayarlı varyantlar; RTX 5060 8 GB, 2560×1440) kazananı. 1080p sınıfı çıkış + DLSS Ultra Quality (~832p) iç render, doku detayı 1 kademe düşük, FG 3× = 90 FPS. 45 sn oyun içi ölçüm: **ort. 30.0 FPS, min 29, ms max 34, VRAM ~6.85 GB, boş RAM ~950 MB, tek takılma yok**. **Otomatik** artık 8 GB ve altı kartlarda bu profili seçer.
 - Ayarlar dosyası paylaşımı yok — tek uygulama = tek `settings.ini`; elle ayar değişince profil otomatik **Özel**'e geçer.
 - GitHub deposu gömülü: **Wyzuee/RPiMLauncher**; otomatik güncelleme yalnızca setup EXE indirir.
 
@@ -27,4 +27,5 @@
 - gofile.io bağlantıları bazı ağlardan erişilemiyor; launcher parça linklerini tarayıcıda açar.
 - gta6-mods.fr doğrudan arşiv indirmesi ücretsiz hesap girişi ister; bu durumda mod sayfası tarayıcıda açılır.
 - Türkçe dublaj paketi henüz dahil değil (altyazı paketi hazır).
+- **Sistem ipucu:** Windows sayfa dosyası (pagefile) HDD'deyse oyunun 17–19 GB bellek ihtiyacı yüzünden 3–10 sn'lik takılmalar olur — sayfa dosyasını NVMe/SSD'de tutun (16–32 GB).
 - Yönetici isteyen bekleyen RAM/VRAM temizliği ve önbellek eşikleri sonraki sürümde.
