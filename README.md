@@ -8,6 +8,10 @@
 
 ## Öne çıkanlar
 
+- **GTA V Tarzı · 60 profili** — en net görüntü + akıcı 60 FPS: **2560×1440 çıkış** + **DLSS Quality** (1708×960 iç render) + **FG 2×**, doku 1 kademe düşük (≤8 GB VRAM), gölge orta, yansımalar kapalı, draw %100, DOF / vignette / heat haze açık, kalabalık %65 / trafik %50. Oyun içi ölçüm (RTX 5060 8 GB): 28.1 FPS taban, min 26, ms 35–38, VRAM ~6.97 GB.
+- **Türkçe dublaj modu gerçekten uygulanıyor** — Modlar ▸ Türkçe Dublaj slotuna konan `winmm.dll` gibi kancalar oyun klasörüne kopyalanır (önceki dosya yedeklenir), kapatınca geri alınır, oyun açılırken otomatik uygulanır. *Not: Prolog Türkçe Dublaj demosunun `winmm.dll`'i Windows Defender tarafından `Trojan:Win32/Wacatac.B!ml` (ML sezgisel) işaretlendi; RπM bu dosyayı paketlemez.*
+- **Oyuncu profilleri — her profilin kendi oyun kaydı**: **Başlat**'a basınca tam ekran bir **oyuncu seçim ekranı** açılır. Gamepad (D-Pad / sol çubuk: gezin, **A**: oyna, **Y**: yeni profil, **X**: sil, **B**: iptal), klavye (yön tuşları, Enter, N, Del, Esc) ve fare ile kullanılır. Her profilin kayıtları `profiles\<id>\saves` altında ayrı tutulur; seçilen profilin kaydı oyuna yüklenir, oyun kapanınca son durum o profile geri yazılır. Aynı cihazı paylaşan farklı oyuncular birbirinin kaydını görmez.
+- **Modlar artık gerçekten uygulanıyor**: OpenSix araç paketleri (`pack-extras.zip` + `levels.o6tail.part1/part2`, ör. 157 gerçek araç) `game\mods` klasörüne kurulur (+ `levels.o6tail` parçalarından birleştirilir, `.o6meta` zaman damgaları yerel RPF'lere eşitlenir, `xinput1_4.dll` rpim.exe yanına konur); `.dll`/`.asi` eklentileri `runtime\mods` klasörüne düz kopyalanır. Aç/kapat anahtarı gerçekten uygular/kaldırır, oyun açıkken mod değişikliği engellenir. Modlar oyun başlarken otomatik uygulanır.
 - **Yerleşik RπM Runtime — optimize çalıştırıcı `rpim.exe`** (vodka tabanlı) — oyun artık `vodka.exe` yerine RπM'e özel `rpim.exe` ile başlatılır. Çalıştırma anında zararsız işletim sistemi optimizasyonları uygulanır: 1 ms zamanlayıcı çözünürlüğü, runtime'ya **Yüksek** CPU önceliği, oyuna **yüksek performanslı GPU** tercihi, GameDVR kapalı, Oyun Modu açık, tam ekran pencere iyileştirmeleri — **render kalitesi düşürülmeden** daha kararlı yükleme.
 - **DLSS / DLSS RR / DLSS INT8 / FSR / XeSS / Streamline / MFG-Unlocker** bileşenleri tek tıkla kurulur (GPU'ya göre otomatik seçim).
 - **Akıllı profil merdiveni** — donanım (GPU adı, VRAM) + monitör çözünürlüğü otomatik algılanır; çıkış merdiveni: **4K → 2K → 1080p → 720p → 480p**.
@@ -56,7 +60,7 @@
 >
 > **Ölçüm notu / sistem ipucu:** İlk testlerde aynı profilde bile rastgele 3–10 sn takılmalar görüldü; nedeni Windows sayfa dosyasının (pagefile) 5400 rpm HDD'de olmasıydı (oyun 17–19 GB bellek ayırıyor, RAM 16 GB). Sayfa dosyası NVMe SSD'ye (16–32 GB) taşındıktan sonra aynı profil **45 sn boyunca 44/45 örnekte tam 30 FPS, min 29, ms max 34** ölçüldü. GTA VI oynarken sayfa dosyanızı mutlaka SSD/NVMe'de tutun.
 >
-> **Sistem ipucu:** Sayfa dosyası (pagefile) HDD'deyse oyunun 17–19 GB'lık bellek ihtiyacı yüzünden 3–10 saniyelik takılmalar olur — Windows sayfa dosyasını NVMe/SSD'de tutun (16–32 GB).
+> **Sistem ipucu:** Oyun sırasında RAM temizliği artık VRAM'e dokunmaz (CUDA rezervasyonu oyunun doku/belleklerini boşaltıp araba sürerken takılmaya yol açıyordu; kaldırıldı). Sayfa dosyası (pagefile) HDD'deyse oyunun 17–19 GB'lık bellek ihtiyacı yüzünden 3–10 saniyelik takılmalar olur — Windows sayfa dosyasını NVMe/SSD'de tutun (16–32 GB).
 
 VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tavanı (4K / 2K / 1080p / 720p / 480p) bu tablonun üstüne **tavan** olarak uygulanır: örneğin **4 GB modu** 2K monitörü düşük çözünürlüğe indirir. Kare hızı hedefi `30` + kare temposu açıktır; Performans 3×, Yüksek FPS 4× FG kullanır.
 
