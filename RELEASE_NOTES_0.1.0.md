@@ -14,6 +14,7 @@
 - **gta6-mods.fr (TR)** mod listesi ve "İndir & Kur".
 - **OBS bağımlılığı kaldırıldı.**
 - **Oyun içi F9/F10 overlay**: RπM logosu (π rozeti), RPiM marka metinleri, **sürüm 0.1.0** (hem F9 panel başlığı hem F10 ayarlar menüsü) ve launcher tema renkleri. F9 paneli Kapalı/Basit/Tam döngüsü, F10 ayarlar menüsü.
+- **Yeni profil "Onerilen · 90"**: oyun ici test serisinin (Kalite / Dengeli / Performans / Yuksek FPS + ayarli varyantlar; RTX 5060 8 GB, 2560x1440) kazanani. 1080p sinifi cikis + DLSS Ultra Quality (~832p) ic render, doku detayi 1 kademe dusuk, FG 3x = 90 FPS. 45 sn'lik olcumde 29.7/29.4 FPS taban, ms max ~41, VRAM ~6.4 GB (~0.8 GB bosluk). **Otomatik** artik 8 GB ve alti kartlarda bu profili secer.
 - Ayarlar dosyası paylaşımı yok — tek uygulama = tek `settings.ini`; elle ayar değişince profil otomatik **Özel**'e geçer.
 - GitHub deposu gömülü: **Wyzuee/RPiMLauncher**; otomatik güncelleme yalnızca setup EXE indirir.
 
