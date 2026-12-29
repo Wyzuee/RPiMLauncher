@@ -45,11 +45,16 @@
 
 | Profil | Amaç | 8 GB / 2K monitör örneği (RTX 5060) |
 | --- | --- | --- |
-| Otomatik ★ | Donanıma göre en dengeli (→ Kalite) | 2560×1440 · iç 1708×960 · Kalite · FG 2× |
-| Kalite · 60 | Görüntü kalitesi | 2560×1440 · iç 1708×960 · Kalite · FG 2× |
-| Dengeli · 60 | Kalite/performans dengesi | 2560×1440 · iç 1280×720 · Performans · FG 2× |
-| Performans · 90 | 90 FPS hedefi | 1920×1080 · iç 960×540 · Performans · FG 3× |
-| Yüksek FPS · 120 | 120 FPS hedefi | 1280×720 · iç 720×720 · Kalite · FG 4× |
+| Otomatik ★ | Donanıma göre en dengeli (≤8 GB → **Önerilen · 90**) | 1920×1080 · iç 1478×832 · Ultra Quality · FG 3× |
+| **Önerilen · 90** | **Oyun içi test kazananı** (drop'suz 30 FPS tabanı → 90 FPS) | 1920×1080 · iç 1478×832 · Ultra Quality · doku 1 kademe ↓ · FG 3× |
+| Kalite · 60 | Görüntü kalitesi (en yüksek çıkış sınıfı) | 2560×1440 · iç 1708×960 · Kalite · FG 2× |
+| Dengeli · 60 | Kalite/performans dengesi | 2560×1440 · iç 1708×960 · Kalite · FG 2× (daha hafif sahne) |
+| Performans · 90 | 90 FPS hedefi | 1920×1080 · iç 1478×832 · Ultra Quality · FG 3× |
+| Yüksek FPS · 120 | 120 FPS hedefi | 1920×1080 · iç 1280×720 · Kalite · FG 4× |
+
+> **Test notu (RTX 5060 8 GB, 2560×1440, 45 sn oyun içi ölçüm):** Kalite 22 FPS ort. (min 4, VRAM 7.07 GB), Dengeli 12 FPS (min 0), Performans 30 FPS (girişte takılma), Yüksek FPS 27 FPS (min 8), **Önerilen · 90 = 29.7 / 29.4 FPS ort., min 23–25, ms max ~41, VRAM ~6.4 GB (~0.8 GB boşluk)**. Yeni profil `optimum` kimliğiyle `profile.rs`'e eklendi; Otomatik, 8 GB ve altı kartlarda onu seçer.
+>
+> **Sistem ipucu:** Sayfa dosyası (pagefile) HDD'deyse oyunun 17–19 GB'lık bellek ihtiyacı yüzünden 3–10 saniyelik takılmalar olur — Windows sayfa dosyasını NVMe/SSD'de tutun (16–32 GB).
 
 VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tavanı (4K / 2K / 1080p / 720p / 480p) bu tablonun üstüne **tavan** olarak uygulanır: örneğin **4 GB modu** 2K monitörü düşük çözünürlüğe indirir. Kare hızı hedefi `30` + kare temposu açıktır; Performans 3×, Yüksek FPS 4× FG kullanır.
 
