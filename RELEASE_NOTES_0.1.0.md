@@ -20,7 +20,8 @@
 - **OBS bağımlılığı kaldırıldı.**
 - **Oyun içi F9/F10 overlay**: RπM logosu (π rozeti), RPiM marka metinleri, **sürüm 0.1.0** (hem F9 panel başlığı hem F10 ayarlar menüsü) ve launcher tema renkleri. F9 paneli Kapalı/Basit/Tam döngüsü, F10 ayarlar menüsü.
 - **Yeni profil "Önerilen · 90"**: oyun içi test serisinin (Kalite / Dengeli / Performans / Yüksek FPS + ayarlı varyantlar; RTX 5060 8 GB, 2560×1440) kazananı. 1080p sınıfı çıkış + DLSS Ultra Quality (~832p) iç render, doku detayı 1 kademe düşük, FG 3× = 90 FPS. 45 sn oyun içi ölçüm: **ort. 30.0 FPS, min 29, ms max 34, VRAM ~6.85 GB, boş RAM ~950 MB, tek takılma yok**. **Otomatik** artık 8 GB ve altı kartlarda bu profili seçer.
-- Ayarlar dosyası paylaşımı yok — tek uygulama = tek `settings.ini`; elle ayar değişince profil otomatik **Özel**'e geçer.
+
+- **Yeni profil "Akıcı · 60 (gerçek)"**: gerçek (FG öncesi) 60 FPS hedefi — 1080p çıkış, DLSS Performance (~540p iç render), FG 2×, kalabalık %50, trafik %25, çizim %70, gölge düşük, yumuşak gölge/çim gölgesi kapalı. Klasik profillerin "30 gerçek × FG" tabanından farklı olarak kare hızı sınırı 60; oyun içi ölçümde gösterilen 60–120 FPS kare üretimiyle gelirken girdi tepkisi gerçek kare hızındadır (RTXMFG: realFps 19.9 → 4× FG ~80). Ayrıca 16 GB tek kanal RAM (tek çubuk) tespiti en etkili donanım iyileştirmesi olarak kullanıcıya bildirilir.- Ayarlar dosyası paylaşımı yok — tek uygulama = tek `settings.ini`; elle ayar değişince profil otomatik **Özel**'e geçer.
 - GitHub deposu gömülü: **Wyzuee/RPiMLauncher**; otomatik güncelleme yalnızca setup EXE indirir.
 
 ## Kurulum
