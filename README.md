@@ -55,14 +55,17 @@
 | Dengeli · 60 | Kalite/performans dengesi | 2560×1440 · iç 1708×960 · Kalite · FG 2× (daha hafif sahne) |
 | Performans · 90 | 90 FPS hedefi | 1920×1080 · iç 1478×832 · Ultra Quality · FG 3× |
 | Yüksek FPS · 120 | 120 FPS hedefi | 1920×1080 · iç 1280×720 · Kalite · FG 4× |
+| **Akıcı · 60 (gerçek)** | **Gerçek (FG öncesi) 60 FPS hedefi** — düşük CPU/VRAM yükü | 1920×1080 · iç 960×540 · Performance · FG 2× · kalabalık %50 · trafik %25 · çizim %70 · gölge düşük |
 
 > **Test notu (RTX 5060 8 GB, 2560×1440, 45 sn oyun içi ölçüm):** Kalite 22.1 FPS ort. (min 4, ms max 240, VRAM 7.07 GB), Dengeli 12.3 FPS (min 0, 10.9 sn takılma), Performans · 90 24.8 FPS (min 2), Yüksek FPS · 120 27.4 FPS (min 8), **Önerilen · 90 = kilitli 30 FPS tabanı (min 29, ms max 34, VRAM ~6.85 GB, boş RAM ~950 MB)**. Yeni profil `optimum` kimliğiyle `profile.rs`'e eklendi; Otomatik, 8 GB ve altı kartlarda onu seçer.
 >
 > **Ölçüm notu / sistem ipucu:** İlk testlerde aynı profilde bile rastgele 3–10 sn takılmalar görüldü; nedeni Windows sayfa dosyasının (pagefile) 5400 rpm HDD'de olmasıydı (oyun 17–19 GB bellek ayırıyor, RAM 16 GB). Sayfa dosyası NVMe SSD'ye (16–32 GB) taşındıktan sonra aynı profil **45 sn boyunca 44/45 örnekte tam 30 FPS, min 29, ms max 34** ölçüldü. GTA VI oynarken sayfa dosyanızı mutlaka SSD/NVMe'de tutun.
 >
+> **Gerçek FPS vs kare üretimi (30.12.2026):** Oyun içi ölçümde RTX 5060 8 GB sistemde tüm klasik profiller **gerçek ~20–30 FPS** tabanında kalıyor; tabloda yazan 60/90/120 kare üretimiyle (FG) gösterilen karedir — girdi tepkisi gerçek FPS hızındadır. RTXMFG durum dosyası bunu doğruluyor: `realFpsMilli 19948` (gerçek 19.9 FPS) → 4× FG ile ~80 gösterilen FPS. Bu yüzden **Akıcı · 60 (gerçek)** profili `frame_rate = 60` sınırı, 1080p çıkış + DLSS Performance (~540p) ve hafif sahne yükü ile gerçek kare hızını yükseltmeyi hedefler. Aynı ölçümde sistemin **tek kanal RAM** (16 GB tek çubuk DDR5-4800, 2 slotun biri boş) ile çalıştığı görüldü — bu, CPU darboğazını ve takılmaları ciddi biçimde artırır; ikinci bir aynı hızda çubuk (çift kanal) en etkili donanım iyileştirmesidir.
+>
 > **Sistem ipucu:** Oyun sırasında RAM temizliği artık VRAM'e dokunmaz (CUDA rezervasyonu oyunun doku/belleklerini boşaltıp araba sürerken takılmaya yol açıyordu; kaldırıldı). Sayfa dosyası (pagefile) HDD'deyse oyunun 17–19 GB'lık bellek ihtiyacı yüzünden 3–10 saniyelik takılmalar olur — Windows sayfa dosyasını NVMe/SSD'de tutun (16–32 GB).
 
-VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tavanı (4K / 2K / 1080p / 720p / 480p) bu tablonun üstüne **tavan** olarak uygulanır: örneğin **4 GB modu** 2K monitörü düşük çözünürlüğe indirir. Kare hızı hedefi `30` + kare temposu açıktır; Performans 3×, Yüksek FPS 4× FG kullanır.
+VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tavanı (4K / 2K / 1080p / 720p / 480p) bu tablonun üstüne **tavan** olarak uygulanır: örneğin **4 GB modu** 2K monitörü düşük çözünürlüğe indirir. Kare hızı hedefi klasik profillerde `30`, Akıcı · 60 (gerçek) profilinde `60` + kare temposu açıktır; Performans 3×, Yüksek FPS 4× FG kullanır.
 
 ## Kurulum
 
