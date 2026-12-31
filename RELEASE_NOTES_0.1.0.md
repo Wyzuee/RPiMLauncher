@@ -30,7 +30,7 @@
 
 ## Kurulum
 
-`RPM-Launcher-Setup-0.1.0.exe` dosyasını indirip çalıştırın (~730 MB, yerleşik runtime + 7-Zip dahil). Setup sihirbazında oyun klasörünü seçin.
+`RPM-Launcher-Setup-0.1.0.exe` dosyasını indirip çalıştırın (~755 MB, yerleşik runtime + 7-Zip dahil). Setup sihirbazında oyun klasörünü seçin.
 
 ## Bilinen sınırlar
 
