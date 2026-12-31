@@ -75,9 +75,8 @@ VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tav
 
 1. Yukarıdaki **İndir** düğmesinden (veya sağdaki **Releases** bölümünden) `RPM-Launcher-Setup-0.1.0.exe` dosyasını indirin — sürümün tek dosyası budur.
 2. Setup'ı çalıştırın; oyun klasörünüzü seçin (launcher içinden **Kurulum → Klasör Seç…** ile sonradan değiştirilebilir).
-3. İlk açılışta sihirbaz GPU adı + VRAM'inize göre önerilen profili (★) gösterir; tek tıkla uygulayın.
-4. **Kurulum** sekmesinde eksik bileşenler için **Eksikleri Kur** düğmesine basın.
-5. Shader prewarm %100 olunca **Başlat** açılır; oyun `rpim.exe` optimize çalıştırıcısı ile başlar.
+3. İlk açılışta **kurulum sihirbazı her şeyi kendisi yapar**: GTA VI klasörünü bulur, eksik zorunlu bileşenleri (Visual C++ 2015-2022, DirectX) kurar, önerilen profili uygular, Türkçe altyazıyı kurar ve shader hazırlığını %100’e getirir.
+4. **Başlat**’a basın; shader hazırlığı eksikse launcher önce onu otomatik çalıştırır, bitince oyun `rpim.exe` optimize çalıştırıcısı ile açılır. Oyun klasörünü değiştirmek için: **Kurulum ▸ Oyun Klasörü ▸ Klasör Seç…**.
 
 ### GTA VI oyun dosyalarını tek tıkla kurmak
 
