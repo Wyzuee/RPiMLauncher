@@ -6,6 +6,10 @@
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1d2533)](../../releases)
 [![Dil](https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e%20%2F%20English-37d67a)](#dil--language)
 
+[![&#11015;&#65039; RPM Launcher Setup v0.1.0 İndir](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20RPM%20Launcher%20Setup%20v0.1.0%20%C4%B0ndir-ff4d2e?style=for-the-badge)](../../releases/latest/download/RPM-Launcher-Setup-0.1.0.exe)
+
+> **[⬇ RPM-Launcher-Setup-0.1.0.exe indir](../../releases/latest/download/RPM-Launcher-Setup-0.1.0.exe)** — Windows 10/11 x64 · ~755 MB · launcher + runtime + altyazı paketi dahil
+
 ## Öne çıkanlar
 
 - **GTA V Tarzı · 60 profili** — en net görüntü + akıcı 60 FPS: **2560×1440 çıkış** + **DLSS Quality** (1708×960 iç render) + **FG 2×**, doku 1 kademe düşük (≤8 GB VRAM), gölge orta, yansımalar kapalı, draw %100, DOF / vignette / heat haze açık, kalabalık %65 / trafik %50. Oyun içi ölçüm (RTX 5060 8 GB): 28.1 FPS taban, min 26, ms 35–38, VRAM ~6.97 GB.
