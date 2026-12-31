@@ -4,6 +4,9 @@
 
 ## Yenilikler
 
+- **Kurulum sihirbazı her şeyi kendisi yapıyor** — ilk açılıştaki sihirbaz eksik zorunlu bileşenleri (Visual C++ 2015-2022, DirectX) otomatik kurar, önerilen profili uygular, Türkçe altyazıyı kurar ve shader hazırlığını %100’e getirir; **Başlat** öncesi hiçbir şey elle yapılmaz. Setup ayrıca Visual C++ çalışma zamanını kurulu değilse sessizce kurar.
+- **Başlat’a basınca oyunun açılmaması düzeltildi** — oyun klasörü/exe’si tüm sürücülerde otomatik aranır (yanlış `game_exe` yolu düzeltilir, alt klasörler taranır); shader hazırlığı %100 değilse **Başlat** önce onu otomatik çalıştırır ve bitince oyunu açar. Başlatılamazsa artık ekranda açık bir hata penceresi çıkar.
+
 - **Türkçe dublaj kaldırıldı** — ilk sürümde dublaj paketi (`winmm.dll`) setup ve launcher’dan çıkarıldı; Türkçe altyazı / menü çevirisi paketi duruyor.
 
 - **GTA V Tarzı · 60 profili** — net görüntü + 60 FPS: 2560×1440 çıkış, DLSS Quality (1708×960 iç render), FG 2×, doku 1 kademe düşük (≤8 GB), gölge orta, yansımalar kapalı, draw %100, kalabalık %65 / trafik %50. Oyun içi: 28.1 FPS taban, min 26, ms 35–38, VRAM ~6.97 GB.
