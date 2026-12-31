@@ -1,11 +1,12 @@
-# RπM Launcher v0.1.0 — beta
+# RπM Launcher v0.1.0 — İlk Sürüm
 
-İlk beta sürümü. GTA VI için performans odaklı, her şeyi tek yerde toplayan Türkçe launcher.
+İlk sürüm. GTA VI için performans odaklı, her şeyi tek yerde toplayan Türkçe launcher.
 
 ## Yenilikler
 
+- **Türkçe dublaj kaldırıldı** — ilk sürümde dublaj paketi (`winmm.dll`) setup ve launcher’dan çıkarıldı; Türkçe altyazı / menü çevirisi paketi duruyor.
+
 - **GTA V Tarzı · 60 profili** — net görüntü + 60 FPS: 2560×1440 çıkış, DLSS Quality (1708×960 iç render), FG 2×, doku 1 kademe düşük (≤8 GB), gölge orta, yansımalar kapalı, draw %100, kalabalık %65 / trafik %50. Oyun içi: 28.1 FPS taban, min 26, ms 35–38, VRAM ~6.97 GB.
-- **Türkçe dublaj modu artık oyuna gerçekten uygulanıyor**: `runtime\mods\tr_dublaj` içindeki `winmm.dll` oyun klasörüne kopyalanır (yedeklenir), kapatınca geri alınır, başlatırken otomatik uygulanır; Modlar kartında paket adı/sürümü görünür. Slot (`winmm.dll` + `dublaj.json`) **setup kurulumuna dahil edildi**; Defender karantinasındaki kopya geri yüklendi, `C:\App\RπM` ve oyun klasörü Defender istisnalarına eklendi. (Prolog Türkçe Dublaj demosunun `winmm.dll`'i Defender'ca `Trojan:Win32/Wacatac.B!ml` işaretlenmişti.)
 - **Oyuncu profilleri (her profilin kendi kaydı)**: **Başlat**'a basınca tam ekran oyuncu seçim ekranı açılır — gamepad, klavye veya fareyle kullanılır (D-Pad/çubuk: gezin, **A/Enter**: oyna, **Y/N**: yeni profil, **X/Del**: sil, **B/Esc**: iptal). Her profilin kayıtları ayrı klasörde tutulur; seçilen profilin kaydı yüklenir, oyun kapanınca o profile kaydedilir. Aynı cihazı farklı kullanıcılar için kullanabilirsin.
 - **Modlar düzeltildi — artık oyuna gerçekten ekleniyor**: OpenSix araç paketleri (ör. 157 gerçek araç: `pack-extras.zip` + `levels.o6tail.part1/part2`) otomatik olarak `game\mods` klasörüne kurulur (`levels.o6tail` birleştirilir, `.o6meta` zaman damgaları eşitlenir, `xinput1_4.dll` rpim.exe yanına konur); `.dll`/`.asi` eklentileri `runtime\mods` içine düz kopyalanır. Aç/kapat anahtarı gerçekten uygular; oyun açıkken mod değişikliği engellenir. Oyun başlarken etkin modlar otomatik uygulanır.
 - **Akıllı RAM + VRAM temizliği**: 5 dakikalık sınırsız VRAM geçişi oyunun doku/belleklerini boşaltıp takılmaya yol açıyordu. Artık otomatik geçişte RAM her zaman temizlenir; VRAM'e yalnızca oyun açıkken **boş VRAM ~600 MB'ın altına düşerse kısa trim** uygulanır (aksi halde rapor "atlandı — boş VRAM N MB" yazar). **Şimdi Temizle** her zaman tam trim yapar. Yeni **geçici dosya temizliği** (TEMP, 24 saatten eski dosyalar; kullanımdakiler atlanır) ayrıntılı rapor döner.
@@ -35,6 +36,5 @@
 
 - gofile.io bağlantıları bazı ağlardan erişilemiyor; launcher içi indirme çalışmazsa "Tarayıcıda Aç" yedek yolu ve `parts` klasörüne elle koyma desteklenir. KVKK onayı zorunludur.
 - gta6-mods.fr doğrudan arşiv indirmesi ücretsiz hesap girişi ister; bu durumda mod sayfası tarayıcıda açılır.
-- Türkçe dublaj slotu (`winmm.dll`) setup kurulumuna dahil edildi; Defender istisnaları eklendi. Altyazı paketi ayrıca kurulur.
 - **Sistem ipucu:** Windows sayfa dosyası (pagefile) HDD'deyse oyunun 17–19 GB bellek ihtiyacı yüzünden 3–10 sn'lik takılmalar olur — sayfa dosyasını NVMe/SSD'de tutun (16–32 GB).
 - Yönetici isteyen bekleyen RAM/VRAM temizliği ve önbellek eşikleri sonraki sürümde.
