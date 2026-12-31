@@ -73,7 +73,7 @@ VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tav
 
 ## Kurulum
 
-1. Sağdaki **Releases** bölümünden `RPM-Launcher-Setup-0.1.0.exe` dosyasını indirin. Yalnızca launcher arayüzünü güncellemek isterseniz `rpm-launcher.exe` dosyasını indirip kurulu `C:\App\RπM\rpm-launcher.exe` üzerine kopyalamanız yeterlidir.
+1. Yukarıdaki **İndir** düğmesinden (veya sağdaki **Releases** bölümünden) `RPM-Launcher-Setup-0.1.0.exe` dosyasını indirin — sürümün tek dosyası budur.
 2. Setup'ı çalıştırın; oyun klasörünüzü seçin (launcher içinden **Kurulum → Klasör Seç…** ile sonradan değiştirilebilir).
 3. İlk açılışta sihirbaz GPU adı + VRAM'inize göre önerilen profili (★) gösterir; tek tıkla uygulayın.
 4. **Kurulum** sekmesinde eksik bileşenler için **Eksikleri Kur** düğmesine basın.
@@ -89,7 +89,7 @@ VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tav
 
 - **gofile.io** bağlantıları bazı ağlarda erişilemez; bu durumda "Tarayıcıda Aç" yedek yolu kullanılabilir ve indirilen partları `parts` klasörüne koymanız yeterlidir. KVKK onayı zorunludur; onay geri alınırsa indirme/kurulum kilitlenir.
 - **gta6-mods.fr** doğrudan arşiv indirmesi Cloudflare + form girişi ister; "İndir & Kur" giriş gerektiğinde sayfayı tarayıcıda açar ve Türkçe bilgi verir.
-- Oyun içi F9/F10 overlay'i runtime ikilisindeki marka alanları ve sürüm sabitleri yamalanarak RπM'e uyarlanır (`scripts/patch_overlay_brand.py`).
+- Oyun içi F9/F10 overlay'i RπM logosu, π rozeti, sürüm 0.1.0 ve launcher tema renkleriyle gelir.
 - Yönetici yetkisi isteyen bekleyen RAM/VRAM temizliği (elevated standby purge) ve önbellek temizleme eşikleri sonraki sürümdedir.
 
 ## Dil / Language
