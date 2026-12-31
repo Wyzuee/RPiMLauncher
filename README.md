@@ -1,15 +1,14 @@
 # RπM Launcher
 
-**GTA VI için performans odaklı, her şeyi tek yerde toplayan Türkçe launcher — v0.1.0 (beta).**
+**GTA VI için performans odaklı, her şeyi tek yerde toplayan Türkçe launcher — v0.1.0 (ilk sürüm).**
 
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.1.0--beta-ff4d2e)](../../releases)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.1.0-ff4d2e)](../../releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1d2533)](../../releases)
 [![Dil](https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e%20%2F%20English-37d67a)](#dil--language)
 
 ## Öne çıkanlar
 
 - **GTA V Tarzı · 60 profili** — en net görüntü + akıcı 60 FPS: **2560×1440 çıkış** + **DLSS Quality** (1708×960 iç render) + **FG 2×**, doku 1 kademe düşük (≤8 GB VRAM), gölge orta, yansımalar kapalı, draw %100, DOF / vignette / heat haze açık, kalabalık %65 / trafik %50. Oyun içi ölçüm (RTX 5060 8 GB): 28.1 FPS taban, min 26, ms 35–38, VRAM ~6.97 GB.
-- **Türkçe dublaj modu gerçekten uygulanıyor** — Modlar ▸ Türkçe Dublaj slotuna konan `winmm.dll` gibi kancalar oyun klasörüne kopyalanır (önceki dosya yedeklenir), kapatınca geri alınır, oyun açılırken otomatik uygulanır. Slot (`runtime\mods\tr_dublaj\winmm.dll` + `dublaj.json`) **setup kurulumuna dahildir**; Defender'ın karantinaya aldığı kopya geri yüklendi ve `C:\App\RπM` ile oyun klasörü Defender istisnalarına eklendi. *Not: Prolog Türkçe Dublaj demosunun `winmm.dll`'i Windows Defender tarafından `Trojan:Win32/Wacatac.B!ml` (ML sezgisel) işaretlenmişti; dosya topluluk yapımı bir dublaj kancasıdır.*
 - **Tek tık "Kur" (oyun + mod)**: oyun kurulumunda Kur düğmesi eksik partları launcher içinde sırayla (part1 → part5) indirir, hepsi inince 7-Zip ile açar, arşivdeki setup'ı sessizce (Inno/NSIS/7z-SFX/MSI) çalıştırır ve oyun klasörünü otomatik seçer. gta6-mods.fr modlarında giriş istenirse mod sayfası açılır ve indirilen arşiv İndirilenler klasörüne düştüğü anda launcher onu otomatik kurup oyuna uygular.
 - **Oyuncu profilleri — her profilin kendi oyun kaydı**: **Başlat**'a basınca tam ekran bir **oyuncu seçim ekranı** açılır. Gamepad (D-Pad / sol çubuk: gezin, **A**: oyna, **Y**: yeni profil, **X**: sil, **B**: iptal), klavye (yön tuşları, Enter, N, Del, Esc) ve fare ile kullanılır. Her profilin kayıtları `profiles\<id>\saves` altında ayrı tutulur; seçilen profilin kaydı oyuna yüklenir, oyun kapanınca son durum o profile geri yazılır. Aynı cihazı paylaşan farklı oyuncular birbirinin kaydını görmez.
 - **Modlar artık gerçekten uygulanıyor**: OpenSix araç paketleri (`pack-extras.zip` + `levels.o6tail.part1/part2`, ör. 157 gerçek araç) `game\mods` klasörüne kurulur (+ `levels.o6tail` parçalarından birleştirilir, `.o6meta` zaman damgaları yerel RPF'lere eşitlenir, `xinput1_4.dll` rpim.exe yanına konur); `.dll`/`.asi` eklentileri `runtime\mods` klasörüne düz kopyalanır. Aç/kapat anahtarı gerçekten uygular/kaldırır, oyun açıkken mod değişikliği engellenir. Modlar oyun başlarken otomatik uygulanır.
@@ -80,13 +79,12 @@ VRAM sınıfı (Otomatik / 4 GB / 6 GB / 8 GB / 12 GB) ve çıkış kalitesi tav
 
 **Kurulum** sekmesindeki "GTA VI Kurulumu" kartında önce **Kurulum klasörü** seçin (parçalar `<klasör>\parts`, oyun `<klasör>\game` altına gelir), ardından **KVKK Aydınlatma Metni ve Açık Rıza Metni**'ni okuyup onay kutusunu işaretleyin. "Kalanları İndir" launcher içindeki indirme penceresinde gofile.io sayfasını açar; `Download` düğmesi (gerekirse otomatik tıklanır) dosyayı doğrudan `parts\partN.rar` olarak kaydeder, sıradaki eksik part otomatik yüklenir. Beş part hazır olunca "Tek Tıkla Kur" boyutları doğrular, `game` klasörüne açar, içindeki setup'ı başlatır ve oyun klasörünü kaydeder. Toplam ~224 GB gerektiğinden boş bir sürücü seçin — disk alanı azsa launcher sizi uyarır.
 
-> Beta notu: v0.1.0 ilk beta sürümüdür. Kurulum paketi yerleşik runtime + 7-Zip + bileşenler dahil ~755 MB'tır.
+> Not: v0.1.0 ilk sürümdür. Kurulum paketi yerleşik runtime + 7-Zip + bileşenler dahil ~755 MB'tır.
 
-## Bilinen sınırlar (beta)
+## Bilinen sınırlar
 
 - **gofile.io** bağlantıları bazı ağlarda erişilemez; bu durumda "Tarayıcıda Aç" yedek yolu kullanılabilir ve indirilen partları `parts` klasörüne koymanız yeterlidir. KVKK onayı zorunludur; onay geri alınırsa indirme/kurulum kilitlenir.
 - **gta6-mods.fr** doğrudan arşiv indirmesi Cloudflare + form girişi ister; "İndir & Kur" giriş gerektiğinde sayfayı tarayıcıda açar ve Türkçe bilgi verir.
-- Türkçe dublaj slotu (`winmm.dll`) setup kurulumuna dahildir ve Defender istisnaları eklendi; dublaj paketinin güncel sürümleri Modlar sekmesinden yönetilir. Altyazı paketi ayrıca kurulur.
 - Oyun içi F9/F10 overlay'i runtime ikilisindeki marka alanları ve sürüm sabitleri yamalanarak RπM'e uyarlanır (`scripts/patch_overlay_brand.py`).
 - Yönetici yetkisi isteyen bekleyen RAM/VRAM temizliği (elevated standby purge) ve önbellek temizleme eşikleri sonraki sürümdedir.
 
@@ -96,4 +94,4 @@ Arayüz Türkçe ve İngilizce'dir; sağ üstteki **Türkçe** düğmesiyle değ
 
 ## Lisans
 
-Bu proje kişisel bir beta çalışmasıdır; GTA VI ve ilgili ticari markalar sahiplerine aittir.
+Bu proje kişisel bir hobi çalışmasıdır; GTA VI ve ilgili ticari markalar sahiplerine aittir.
