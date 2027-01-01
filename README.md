@@ -4,22 +4,22 @@
 
 <p align="center">
 
-[![⬇ İndir — RPM Launcher v0.1.2](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20RPM%20Launcher%20v0.1.2%20%C4%B0ND%C4%B0R-ff4d2e?style=for-the-badge&logo=windows11&logoColor=white&labelColor=151c2b)](../../releases/latest/download/RPM-Launcher-Setup-0.1.2.exe)
+[![⬇ İndir — RPM Launcher v0.1.3](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20RPM%20Launcher%20v0.1.3%20%C4%B0ND%C4%B0R-ff4d2e?style=for-the-badge&logo=windows11&logoColor=white&labelColor=151c2b)](../../releases/latest/download/RPM-Launcher-Setup-0.1.3.exe)
 
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.1.2-ff4d2e?style=flat-square)](../../releases)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.1.3-ff4d2e?style=flat-square)](../../releases)
 [![Platform](https://img.shields.io/badge/Windows%2010%2F11%20x64-1d2533?style=flat-square)](#)
 [![Boyut](https://img.shields.io/badge/%7E781%20MB-1d2533?style=flat-square)](#)
 [![Dil](https://img.shields.io/badge/T%C3%BCrk%C3%A7e%20%2F%20English-37d67a?style=flat-square)](#)
 
 </p>
 
-Windows 10/11 · 64-bit · tek kurulum dosyası (`RPM-Launcher-Setup-0.1.2.exe`)
+Windows 10/11 · 64-bit · tek kurulum dosyası (`RPM-Launcher-Setup-0.1.3.exe`)
 
 ---
 
 ## Kurulum rehberi
 
-1. Yukarıdaki **İndir** düğmesine bas, `RPM-Launcher-Setup-0.1.2.exe` iner.
+1. Yukarıdaki **İndir** düğmesine bas, `RPM-Launcher-Setup-0.1.3.exe` iner.
 2. Kurulumu çalıştır. Oyun klasörünü sorar; GTA VI yoksa boş geçebilirsin.
 3. Launcher açılınca **kurulum sihirbazı** her şeyi kendisi yapar:
    - GTA VI klasörünü bulur,
