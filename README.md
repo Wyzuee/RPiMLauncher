@@ -39,7 +39,7 @@ Windows 10/11 · 64-bit · tek kurulum dosyası (`RPM-Launcher-Setup-0.1.2.exe`)
 - **Her profilin kendi kaydı** — oyuncu seçim ekranı, oyun kolu / klavye / fare ile.
 - **Modlar** — OpenSix araç paketleri, gta6-mods.fr listesi, Türkçe altyazı.
 - **Oyun içi F9/F10 overlay** — π rozeti, sürüm ve launcher renkleri.
-- **Tek tık "Kur"** — GTA VI partları indirilir, açılır, setup'ı sessizce kurulur. **Duraklat / İptal / % ilerleme**.
+- **Tek tık "Kur"** — oyun launcher'a gömülü torrent ile tek seferde indirilir. **Duraklat / İptal / % ilerleme**.
 - **Otomatik güncelleme** — GitHub'daki son sürümü denetler, setup'ı indirip kurar.
 
 ---
