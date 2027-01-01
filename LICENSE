@@ -1,0 +1,47 @@
+Business Source License 1.1
+
+Parameters
+----------
+
+Licensor:             Wyzuee (RπM)
+Licensed Work:        RπM Launcher
+                      (rpm-launcher.exe, the RπM runtime integration, installer,
+                      launcher source code and documentation in this repository)
+Additional Use Grant: You may use the Licensed Work for personal, non-commercial
+                      purposes only. Any commercial use, redistribution for profit,
+                      reverse engineering, decompilation, tampering with or
+                      circumventing licence/activation checks, or creating a
+                      competing product from the Licensed Work is not permitted.
+Change Date:          2030-01-01
+Change License:       GNU General Public License, version 3 or later (GPL-3.0-or-later)
+
+Terms
+-----
+
+The Licensor hereby grants you the right to copy, modify, create derivative
+works, redistribute, and make non-production use of the Licensed Work. The
+Licensor may make an Additional Use Grant, above, permitting limited production
+use.
+
+Effective on the Change Date, or the fourth anniversary of the first publicly
+available distribution of a specific version of the Licensed Work under this
+License, whichever comes first, the Licensor hereby grants you rights under the
+terms of the Change License, and the rights granted in the paragraph above
+terminate.
+
+If your use of the Licensed Work does not comply with the requirements
+currently in effect in this License, you must purchase a commercial licence
+from the Licensor. Please contact the Licensor for details.
+
+The Licensed Work is provided "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE LICENSED WORK OR THE USE OR OTHER DEALINGS IN
+THE LICENSED WORK.
+
+This is the standard Business Source License 1.1 text with the parameters above;
+it is not an Open Source licence until the Change Date.
+
+Copyright (c) 2026 Wyzuee / RπM. All rights reserved.
