@@ -13,13 +13,13 @@
 
 </p>
 
-Windows 10/11 · 64-bit · tek kurulum dosyası (`RPM-Launcher-Setup-0.1.3.exe`)
+Windows 10/11 · 64-bit · tek kurulum dosyası (`RPM-Launcher-Setup-0.1.2.exe`)
 
 ---
 
 ## Kurulum rehberi
 
-1. Yukarıdaki **İndir** düğmesine bas, `RPM-Launcher-Setup-0.1.3.exe` iner.
+1. Yukarıdaki **İndir** düğmesine bas, `RPM-Launcher-Setup-0.1.2.exe` iner.
 2. Kurulumu çalıştır. Oyun klasörünü sorar; GTA VI yoksa boş geçebilirsin.
 3. Launcher açılınca **kurulum sihirbazı** her şeyi kendisi yapar:
    - GTA VI klasörünü bulur,
